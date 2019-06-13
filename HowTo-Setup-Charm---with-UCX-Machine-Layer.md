@@ -1,7 +1,7 @@
 This wiki post shows the installation and configuration steps needed to set up Charm++ to run with UCX machine layer
 
 ## References
-https://github.com/UIUC-PPL/charm/blob/master/doc/charm%2B%2B/manual.rst
+* https://github.com/UIUC-PPL/charm/blob/master/doc/charm%2B%2B/manual.rst
 
 ## Configuration
 **1. Clone the latest Charm++ from the master.**
