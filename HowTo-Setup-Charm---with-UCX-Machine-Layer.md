@@ -74,7 +74,7 @@ Look for the text "Charm++  built successfully."
 `../../../bin/charmc  -I../../../src/conv-core pingpong.C`
 `../../../bin/charmc  -language charm++ -o pgm pingpong.o`
 
-6. Allocate 2 notes on an HPC cluster and try the pgm (pingpong)
+**6. Allocate 2 notes on an HPC cluster and try the pgm (pingpong)**
 For example:
 
 `% salloc -N 2 -p thor`
