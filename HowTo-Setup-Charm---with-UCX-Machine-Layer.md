@@ -4,7 +4,7 @@ This wiki post shows the installation and configuration steps needed to set up C
 https://github.com/UIUC-PPL/charm/blob/master/doc/charm%2B%2B/manual.rst
 
 ## Configuration
-1. Clone the latest Charm++ from the master.
+**1. Clone the latest Charm++ from the master.**
 
 % git clone https://github.com/UIUC-PPL/charm
 % cd charm 
@@ -15,12 +15,12 @@ CMakeLists.txt  README   README.bigsim  a.tgz            charm.spec  coverage  e
 
 
 
-2. Download UCX from the openusx git:https://github.com/openucx/ucx
+**2. Download UCX from the openusx git:https://github.com/openucx/ucx**
 Follow the instruction to install UCX on your machine.
 
 
 
-3. Compile Charm++ with UCX Machine layer.
+**3. Compile Charm++ with UCX Machine layer.**
 
 Look for the text "Charm++  built successfully."
 
@@ -33,7 +33,7 @@ charm++ built successfully.
 
 
 
-4. Try out a sample program like ucx-linux-x86_64/tests/charm++/simplearrayhello
+**4. Try out a sample program like ucx-linux-x86_64/tests/charm++/simplearrayhello**
 
 % cd ucx-linux-x86_64/tests/charm++/simplearrayhello/
  
@@ -65,7 +65,7 @@ All done
 
 
 
-5. Run some pingpong test
+**5. Run some pingpong test**
 
 % cd ../pingpong/
  
