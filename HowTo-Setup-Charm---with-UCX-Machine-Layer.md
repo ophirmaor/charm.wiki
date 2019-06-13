@@ -15,16 +15,15 @@ CMakeLists.txt  README   README.bigsim  a.tgz            charm.spec  coverage  e
 
 
 
-**2. Download UCX from the openusx git:https://github.com/openucx/ucx**
+**2. Download UCX from the openusx git: https://github.com/openucx/ucx**
 Follow the instruction to install UCX on your machine.
-
 
 
 **3. Compile Charm++ with UCX Machine layer.**
 
 Look for the text "Charm++  built successfully."
 
-% ./build charm++ ucx-linux-x86_64 -j16 --no-shared --with-production 2>&1 | tee ../charm-6.8.2-hpcx-2.4.0-pre-ucx-intel-2018.5.274-no-avx.build.log
+`% ./build charm++ ucx-linux-x86_64 -j16 --no-shared --with-production 2>&1 | tee ../charm-6.8.2-hpcx-2.4.0-pre-ucx-intel-2018.5.274-no-avx.build.log`
  
 
 ...
